@@ -1,5 +1,8 @@
 # Embedded Car V16D Full Loop
 
+[中文说明](README_CN.md) ｜ [完整闭环启动指令](docs/README_完整闭环启动说明.md)
+
+
 ## Verified baseline
 
 Verified on 2026-07-12:
