@@ -1,6 +1,7 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyo
 
 # ROS
 build/
@@ -10,14 +11,27 @@ logs/
 *.bag
 *.db3
 
-# Archives and runtime files
+# Archives and runtime output
 *.tar.gz
 *.zip
 *.part
 *.CORRUPT
 *.log
+*.mp4
 
-# Editors
+# Historical copies
+*_BEFORE_*
+*_SUCCESS_*
+*.bak
+*.bak_*
+archive_*/
+_archive_*/
+backup*/
+backups/
+patch_*.py
+rollback_*.py
+
+# IDE
 .vscode/
 .idea/
 *.swp
@@ -29,24 +43,3 @@ logs/
 *.key
 id_rsa
 id_ed25519
-
-# BEGIN V16D VERIFIED BASELINE FILTERS
-
-# Historical chassis copies and IDE-generated output
-project/control/chassis/archive_old_chassis/
-project/control/chassis/o/
-project/control/chassis/docs_legacy/
-
-# Temporary patch, rollback and backup files
-project/patch_*.py
-project/rollback_*.py
-project/**/*backup*
-project/**/*rollback*
-project/**/*_BEFORE_*
-project/**/*.bak
-project/**/*.bak_*
-project/scripts/*patch*
-project/control/chassis/*patch*
-project/control/chassis/*SUCCESS*
-
-# END V16D VERIFIED BASELINE FILTERS
